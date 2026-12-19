@@ -73,11 +73,15 @@ __metadata:
   resolution: "@ortoo/json2bson@workspace:."
   dependencies:
     bson: "npm:^6.8.0"
+    bson6: "npm:bson@6.10.4"
+    bson7: "npm:bson@7.3.4"
     eslint: "npm:^7.32.0"
     lodash.isarray: "npm:^4.0.0"
     lodash.isobject: "npm:^3.0.2"
     lodash.isstring: "npm:^4.0.1"
     prettier: "npm:^3.3.3"
+  peerDependencies:
+    bson: ^6.8.0 || ^7.0.0
   languageName: unknown
   linkType: soft
 
@@ -185,6 +189,20 @@ __metadata:
     balanced-match: "npm:^1.0.0"
     concat-map: "npm:0.0.1"
   checksum: 10c0/695a56cd058096a7cb71fb09d9d6a7070113c7be516699ed361317aca2ec169f618e28b8af352e02ab4233fb54eb0168460a40dc320bab0034b36ab59aaad668
+  languageName: node
+  linkType: hard
+
+"bson6@npm:bson@6.10.4":
+  version: 6.10.4
+  resolution: "bson@npm:6.10.4"
+  checksum: 10c0/6c6819ce642516901349f42c5d9d131d5a4e84352a3859c814d4abf6b2b9249e3685b57fc4cf7b5737fb5c71252f65900a41826c1429815a93e43f0f5bb3c173
+  languageName: node
+  linkType: hard
+
+"bson7@npm:bson@7.3.4":
+  version: 7.3.4
+  resolution: "bson@npm:7.3.4"
+  checksum: 10c0/8bef34eec1892ca7e5d59c1c44cd807acdc42f5933ff93c47d8f3e3cfb822aeda86c73e01975599934029e06d7393ffb38bea8ed2683920f1c0cad6a5ccaa282
   languageName: node
   linkType: hard
 

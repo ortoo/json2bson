@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "lint": "eslint index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test test/json2bson.test.js"
   },
   "repository": {
     "type": "git",
@@ -17,12 +17,17 @@
     "url": "https://github.com/ortoo/json2bson/issues"
   },
   "homepage": "https://github.com/ortoo/json2bson#readme",
+  "peerDependencies": {
+    "bson": "^6.8.0 || ^7.0.0"
+  },
   "devDependencies": {
+    "bson": "^6.8.0",
+    "bson6": "npm:bson@6.10.4",
+    "bson7": "npm:bson@7.3.4",
     "eslint": "^7.32.0",
     "prettier": "^3.3.3"
   },
   "dependencies": {
-    "bson": "^6.8.0",
     "lodash.isarray": "^4.0.0",
     "lodash.isobject": "^3.0.2",
     "lodash.isstring": "^4.0.1"
